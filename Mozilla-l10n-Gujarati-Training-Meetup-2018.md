@@ -1,21 +1,17 @@
 ## **Overview**
 
-***
 This is going to be the first event training meetup for Gujarati locale. This meetup will increase localization consistency for users, build relevant skills in volunteers for their future success and provide training for veteran and new localizers on changes to the localization process. 
 
 ## Goals
 
-***
-
 Since localization is a unique contribution area requiring the development of certain skills to be successful, regular community meetups help communities to establish best practices among themselves on how to translate content across their Mozilla localizations. These meetups increase localization consistency for users, build relevant skills in volunteers for their future success, and provide training for veteran and new localizers on changes to the localization process.
 
-## Event Link
-***
+### Event Link
+
 * [Reps Event Link](https://reps.mozilla.org/e/mozilla-l10n-gujarati-training-meetup-2018/)
 
-## **Agenda And detail schedule for Event:**
+## **Schedule for Event:**
 
-***
 ### 1st December 2018, Saturday
 
 ***
