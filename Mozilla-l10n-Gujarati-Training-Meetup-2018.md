@@ -70,3 +70,13 @@ If you need more information or for anything urgent, please don't hesitate to re
 * 16:30 to 17: 00:- Review for the day what things should improve and what you like overall feedback sharing
 * 17:00 to 17: 30:- Community grow and future events planning
 * 17:30 to 18: 00:- Swag distribution And Firefox cake cutting.
+***
+### Post Event
+***
+### Blog posts
+***
+### Photos
+***
+### Social Media
+***
+### Outcome
