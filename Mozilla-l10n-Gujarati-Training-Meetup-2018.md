@@ -10,7 +10,7 @@ Since localization is a unique contribution area requiring the development of ce
 
 * [Reps Event Link](https://reps.mozilla.org/e/mozilla-l10n-gujarati-training-meetup-2018/)
 
-### Event Location
+### Event Venue
 
 * TBD (Updated soon)
 
