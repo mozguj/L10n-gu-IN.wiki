@@ -10,6 +10,28 @@ Since localization is a unique contribution area requiring the development of ce
 
 * [Reps Event Link](https://reps.mozilla.org/e/mozilla-l10n-gujarati-training-meetup-2018/)
 
+### Event Location
+
+* TBD (Updated soon)
+
+### Travel
+
+People who will be traveling less than 800 KMs will be provided TRAIN/BUS travel. People who will be traveling more than 800 KMs will be provided AIR travel. (Lowest Fare Flight)
+
+Onward Journey: You can start on Friday evening or Saturday early morning.
+
+Backward Journey: You can start on Sunday evening or Monday early morning. 
+
+### Language
+
+* Most spoken languages are Gujarati, Hindi and/or English.
+* English signs are common.
+* Most shopkeepers/ drivers understand basic Gujarati and Hindi.
+
+### Contacts
+
+If you need more information or for anything urgent, please don't hesitate to reach the local contacts which will be communicated by email. 
+
 ## **Schedule for Event:**
 
 ### 1st December 2018, Saturday
