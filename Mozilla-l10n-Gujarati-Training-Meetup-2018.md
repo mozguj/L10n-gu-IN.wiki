@@ -39,16 +39,16 @@ If you need more information or for anything urgent, please don't hesitate to re
 ***
 
 * 09:00 to 09:30 :- Registration
-* 09:30 to 10: 00:- Introduction and Agenda and Aim of meetup reviewing
+* 09:30 to 10:00:- Introduction and Agenda and Aim of meetup reviewing
 * 10:00 to 10: 30:- How to bring impact on Mozilla mission through Localization and QA
 * 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy
 * 10:30 to 11: 00:- Tea Break
-* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on
+* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on 
 * 12:00 to 13: 00:- Testing Projects and how to start with testing
-* 13:00 to 14: 00:- Break
-* 14:00 to 15: 00:- Introduction to Bugzilla and Bug Filing, Access Rights, Mozilla L10n Blog, etc
-* 15:00 to 15: 30:- Tea break
-* 15:30 to 16: 00:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc )
+* 13:00 to 14: 00:- Lunch Break
+* 14:00 to 15: 00:- Open session on l10n 
+* 14:45 to 15: 00:- Tea break
+* 15:00 to 15: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc )
 * 16:00 to 18: 00:- Pending testing projects (Mozilla.org, Firefox etc.)
 * 17:30 to 18: 00:- Review of today's work and Feedback
 
