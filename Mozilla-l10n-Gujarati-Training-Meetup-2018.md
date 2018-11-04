@@ -32,6 +32,10 @@ Backward Journey: You can start on Sunday evening or Monday early morning.
 
 If you need more information or for anything urgent, please don't hesitate to reach the local contacts which will be communicated by email. 
 
+### Warm-up series for the team GU
+
+Source: https://github.com/mozguj/L10n-gu-IN/issues/20
+
 ## **Schedule for Event:**
 
 ### 1st December 2018, Saturday
