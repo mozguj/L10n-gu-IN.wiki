@@ -61,7 +61,8 @@ If you need more information or for anything urgent, please don't hesitate to re
 * 09:30 to 10: 30:- Completing yesterdays pending task or a new task
 * 10:30 to 11: 00:- tea break
 * 11:00 to 12: 00:- Introduction to Transvision, Fluent, How to use, when to use. (Hands-on)
-* 12:00 to 13: 00:- Introduction to Style guide and terminologies
+* 11:00 to 12: 00:- Introduction to Style guide and terminologies
+* 12:00 to 13: 00:- Easy hands with GitHub. 
 * 13:00 to 14: 00:- Lunch break
 * 14:00 to 15: 00:- Small game for translating words & Testing Focus for Android and Firefox screenshot
 * 15:00 to 15: 30:- Tea Break
