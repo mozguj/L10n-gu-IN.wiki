@@ -12,7 +12,8 @@ Since localization is a unique contribution area requiring the development of ce
 
 ### Event Venue
 
-* TBD (Updated soon)
+* IGNITE: Incubator & Co-Working Space
+* Full Address : 6th Floor, Block - D, Silver Oak Campus, Opp. Lambda Research, Nr. Hotel Aloft, Ahmedabad, Gujarat 382481
 
 ### Travel
 
