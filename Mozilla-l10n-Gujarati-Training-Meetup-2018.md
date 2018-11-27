@@ -51,7 +51,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on 
 * 12:00 to 13: 00:- Testing Projects and how to start with testing
 * 13:00 to 14: 00:- Lunch Break
-* 14:00 to 15: 00:- Open session on l10n 
+* 14:00 to 15: 00:- Team work
 * 14:45 to 15: 00:- Tea break
 * 15:00 to 15: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc )
 * 16:00 to 18: 00:- Pending testing projects (Mozilla.org, Firefox etc.)
