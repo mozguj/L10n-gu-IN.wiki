@@ -46,7 +46,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 09:00 to 09:30 :- Registration
 * 09:30 to 10:00:- Introduction and Agenda and Aim of meetup reviewing ( Mehul Patel) 
 * 10:00 to 10: 30:- How to bring impact on Mozilla mission through Localization and QA (Mehul Patel) 
-* 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy ( Mehul Patel) 
+* 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy + New structure ( Mehul Patel) 
 * 10:30 to 11: 00:- Tea Break
 * 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on ( Drashti Pandya) 
 * 12:00 to 13: 00:- Testing Projects and how to start with testing ( Siddhi Dave) 
