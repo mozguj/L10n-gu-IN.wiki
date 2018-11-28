@@ -56,7 +56,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 16:00 to 16: 15:- Tea break
 * 16:15 to 16: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc ) (Mehul Patel) 
 * 16:30 to 17: 30:- Pending translation projects - Mozilla.org, Firefox etc.(Everyone)
-* 17:30 to 18: 30:- Style Guide Review + complete darft ( Drashti Pandya + Everyone)
+* 17:30 to 18: 30:- Style Guide Review + complete draft ( Drashti Pandya + Everyone)
 * 18:30 to 19: 00:- Review of today's work and Feedback ( Mehul Patel) 
 
 
