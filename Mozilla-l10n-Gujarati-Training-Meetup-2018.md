@@ -67,8 +67,8 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 09:00 to 09: 50:- Yesterday's work review + Follow up ( Mehul Patel) 
 * 09:15 to 10: 15:- Completing yesterdays pending task or a new task ( Task given by the Managers) 
 * 10:15 to 10: 30:- Tea break
-* 10:30 to 11: 30:- Introduce Style guide for Gujarati language. ( Drashti Pandya + Everyone )
-* 11.:30 to 12:30:- Quality review of Mozilla.org and other associated webpages. (Everyone) + 15 min Team Update
+* 10:30 to 11: 30:- Introduce Style guide for the Gujarati language. ( Drashti Pandya + Everyone )
+* 11.:30 to 12:30:- Quality review of Mozilla.org and other associated web pages. (Everyone) + 15 min Team Update
 * 12:30 to 13: 00:- Introduction to Transvision, Fluent, How to use, when to use. (Hands-on) ( Mitesh Pokar) 
 * 13:00 to 14: 00:- Lunch break
 * 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox for Android. ( Drashti Pandya) 
@@ -80,6 +80,12 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 17:00 to 17: 30:- Review of today's work and Feedback Overall ( Mehul Patel) 
 * 17:30 to 18: 30:- Swag distribution And Firefox cake cutting. ( Everyone) 
 * 18:00 to 18: 30:- Signing off with Group selfie. 
+
+#### Open session - Introduction to l10n ####
+We are a pleasure to let you know that Mozilla Gujarat conducting an Open session on "l10n" which generally called as localization. We'll give a brief idea on what is localization, why localization is important these days and how to get started by contributing to different opensource projects and tool. 
+
+* RSVP [Here](https://www.facebook.com/events/1601921283243394)
+
 ### Post Event
 ***
 ### Blog posts
