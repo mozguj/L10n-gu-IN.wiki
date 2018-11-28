@@ -69,9 +69,9 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 11:00 to 12: 00:- Introduction to Style guide and terminologies
 * 12:00 to 13: 00:- Easy hands with GitHub. 
 * 13:00 to 14: 00:- Lunch break
-* 14:00 to 15: 00:- Small game for translating words & Testing Focus for Android and Firefox screenshot
-* 15:00 to 15: 30:- Tea Break
-* 15:30 to 16: 00:- Team updates Wiki info, Github info, Pontoon info
+* 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox screenshot
+* 14:30 to 15:30:- Team updates Wiki info, Github info, Pontoon info
+* 15:30 to 16: 00:- Tea Break
 * 16:00 to 16: 30:- Introduction to Mozilla L10n blogs and terminologies
 * 16:30 to 17: 00:- Review for the day what things should improve and what you like overall feedback sharing
 * 17:00 to 17: 30:- Community grow and future events planning
