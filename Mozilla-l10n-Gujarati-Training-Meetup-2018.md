@@ -56,15 +56,15 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 16:00 to 16: 15:- Tea break
 * 16:15 to 16: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc ) (Mehul Patel) 
 * 16:30 to 17: 30:- Pending translation projects - Mozilla.org, Firefox etc.(Everyone)
-* 17:30 to 18: 30:- Style Guide Review + complete darft ( Drashati Pandya + Everyone)
-* 18:30 to 19: 00:- Review of today's work and Feedback
+* 17:30 to 18: 30:- Style Guide Review + complete darft ( Drashti Pandya + Everyone)
+* 18:30 to 19: 00:- Review of today's work and Feedback ( Mehul Patel) 
 
 
 ### 2nd December 2018, Sunday
 
 ***
 
-* 09:00 to 09: 50:- Yesterday's work review. Agenda Review
+* 09:00 to 09: 50:- Yesterday's work review + Follow up ( Mehul Patel) 
 * 09:15 to 10: 15:- Completing yesterdays pending task or a new task ( Task given by the Managers) 
 * 10:15 to 10: 30:- Tea break
 * 10:30 to 11: 30:- Introduce Style guide for Gujarati language. ( Drashti Pandya + Everyone )
