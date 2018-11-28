@@ -13,7 +13,7 @@ Since localization is a unique contribution area requiring the development of ce
 ### Event Venue
 
 * IGNITE: Incubator & Co-Working Space
-* Full Address : 6th Floor, Block - D, Silver Oak Campus, Opp. Lambda Research, Nr. Hotel Aloft, Ahmedabad, Gujarat 382481
+* Full Address: 6th Floor, Block - D, Silver Oak Campus, Opp. Lambda Research, Nr. Hotel Aloft, Ahmedabad, Gujarat 382481
 
 ### Travel
 
@@ -44,39 +44,43 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 ***
 
 * 09:00 to 09:30 :- Registration
-* 09:30 to 10:00:- Introduction and Agenda and Aim of meetup reviewing
-* 10:00 to 10: 30:- How to bring impact on Mozilla mission through Localization and QA
-* 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy
+* 09:30 to 10:00:- Introduction and Agenda and Aim of meetup reviewing ( Mehul Patel) 
+* 10:00 to 10: 30:- How to bring impact on Mozilla mission through Localization and QA (Mehul Patel) 
+* 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy ( Mehul Patel) 
 * 10:30 to 11: 00:- Tea Break
-* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on 
-* 12:00 to 13: 00:- Testing Projects and how to start with testing
+* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on ( Drashti Pandya) 
+* 12:00 to 13: 00:- Testing Projects and how to start with testing ( Siddhi Dave) 
 * 13:00 to 14: 00:- Lunch Break
-* 14:00 to 15: 00:- Team work
-* 14:45 to 15: 00:- Tea break
-* 15:00 to 15: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc )
-* 16:00 to 18: 00:- Pending testing projects (Mozilla.org, Firefox etc.)
-* 17:30 to 18: 00:- Review of today's work and Feedback
+* 14:00 to 15: 00:- Team Breakout - Focus for Android Quality Check & Terminology Consistency (Everyone) + 15 min Team Update
+* 15:00 to 16: 00:- Team Breakout - Firefox for Android and Desktop Quality Check & Terminology Consistency (Everyone) + 15 min Team Update
+* 16:00 to 16: 15:- Tea break
+* 16:15 to 16: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc ) (Mehul Patel) 
+* 16:30 to 17: 30:- Pending translation projects - Mozilla.org, Firefox etc.(Everyone)
+* 17:30 to 18: 30:- Style Guide Review + complete darft ( Drashati Pandya + Everyone)
+* 18:30 to 19: 00:- Review of today's work and Feedback
 
 
 ### 2nd December 2018, Sunday
 
 ***
 
-* 09:00 to 09: 30:- Yesterday's work review. Agenda Review
-* 09:30 to 10: 30:- Completing yesterdays pending task or a new task
-* 10:30 to 11: 00:- tea break
-* 11:00 to 12: 00:- Introduction to Transvision, Fluent, How to use, when to use. (Hands-on)
-* 11:00 to 12: 00:- Introduction to Style guide and terminologies
-* 12:00 to 13: 00:- Easy hands with GitHub. 
+* 09:00 to 09: 50:- Yesterday's work review. Agenda Review
+* 09:15 to 10: 15:- Completing yesterdays pending task or a new task ( Task given by the Managers) 
+* 10:15 to 10: 30:- Tea break
+* 10:30 to 11: 30:- Introduce Style guide for Gujarati language. ( Drashti Pandya + Everyone )
+* 11.:30 to 12:30:- Quality review of Mozilla.org and other associated webpages. (Everyone) + 15 min Team Update
+* 12:30 to 13: 00:- Introduction to Transvision, Fluent, How to use, when to use. (Hands-on) ( Mitesh Pokar) 
 * 13:00 to 14: 00:- Lunch break
-* 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox screenshot
-* 14:30 to 15:30:- Team updates Wiki info, Github info, Pontoon info
-* 15:30 to 16: 00:- Tea Break
-* 16:00 to 16: 30:- Introduction to Mozilla L10n blogs and terminologies
-* 16:30 to 17: 00:- Review for the day what things should improve and what you like overall feedback sharing
-* 17:00 to 17: 30:- Community grow and future events planning
-* 17:30 to 18: 00:- Swag distribution And Firefox cake cutting.
-***
+* 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox for Android. ( Drashti Pandya) 
+* 14:30 to 15:30:-  Team updates Wiki info, Github info, Pontoon info ( Hariom Panchal) 
+* 15:30 to 15: 45:- Tea Break
+* 15:45 to 16: 00:- Introduction to Mozilla L10n blogs and terminologies ( Hariom Panchal) 
+* 16:00 to 16: 30:- Easy hands with GitHub. (Mehul Patel) 
+* 16:30 to 17: 00:- Review for the day what things should improve and what you like overall feedback sharing (Mehul 
+* 17:00 to 17: 30:- Community grow and future events planning ( Mehul Patel + Everyone) 
+* 17:30 to 18: 00:- Review of today's work and Feedback Overall ( Mehul Patel) 
+* 18:00 to 18: 30:- Swag distribution And Firefox cake cutting. ( Everyone) 
+* 18:30 to 19: 00:- Signing off with Group selfie. 
 ### Post Event
 ***
 ### Blog posts
