@@ -76,11 +76,10 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 15:30 to 15: 45:- Tea Break
 * 15:45 to 16: 00:- Introduction to Mozilla L10n blogs and terminologies ( Hariom Panchal) 
 * 16:00 to 16: 30:- Easy hands with GitHub. (Mehul Patel) 
-* 16:30 to 17: 00:- Review for the day what things should improve and what you like overall feedback sharing (Mehul 
-* 17:00 to 17: 30:- Community grow and future events planning ( Mehul Patel + Everyone) 
-* 17:30 to 18: 00:- Review of today's work and Feedback Overall ( Mehul Patel) 
-* 18:00 to 18: 30:- Swag distribution And Firefox cake cutting. ( Everyone) 
-* 18:30 to 19: 00:- Signing off with Group selfie. 
+* 16:30 to 17: 00:- Community grow and future events planning ( Mehul Patel + Everyone) 
+* 17:00 to 17: 30:- Review of today's work and Feedback Overall ( Mehul Patel) 
+* 17:30 to 18: 30:- Swag distribution And Firefox cake cutting. ( Everyone) 
+* 18:00 to 18: 30:- Signing off with Group selfie. 
 ### Post Event
 ***
 ### Blog posts
