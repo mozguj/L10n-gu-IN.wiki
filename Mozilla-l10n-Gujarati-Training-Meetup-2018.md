@@ -89,7 +89,7 @@ We are a pleasure to let you know that Mozilla Gujarat conducting an Open sessio
 * RSVP [Here](https://www.facebook.com/events/1601921283243394)
 
 ### Post Event
-* [Meetup Reports] (https://github.com/mozguj/L10n-gu-IN/blob/master/Meetup/Mozilla%20l10n%20Gujarati%20Training%20Meetup%202018.pdf) 
+* [Meetup Reports](https://github.com/mozguj/L10n-gu-IN/blob/master/Meetup/Mozilla%20l10n%20Gujarati%20Training%20Meetup%202018.pdf) 
 
 ***
 ### Blog posts
