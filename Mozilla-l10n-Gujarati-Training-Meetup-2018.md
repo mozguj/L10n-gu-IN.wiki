@@ -48,7 +48,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 10:00 to 10: 30:- How to bring impact on Mozilla mission through Localization and QA (Mehul Patel) 
 * 10:00 to 10: 30:- What we have achieved in the past and Understanding hierarchy + New structure ( Mehul Patel) 
 * 10:30 to 11: 00:- Tea Break
-* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on ( Drashti Pandya) 
+* 11:00 to 12: 00:- Pontoon Introduction and Tips and Tricks hands-on ( Mehul Patel) 
 * 12:00 to 13: 00:- Testing Projects and how to start with testing ( Siddhi Dave) 
 * 13:00 to 14: 00:- Lunch Break
 * 14:00 to 15: 00:- Team Breakout - Focus for Android Quality Check & Terminology Consistency (Everyone) + 15 min Team Update
@@ -56,7 +56,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 16:00 to 16: 15:- Tea break
 * 16:15 to 16: 30:- How to reach out to individuals for help or question (Teammate, Locale manager, L10n Staff etc ) (Mehul Patel) 
 * 16:30 to 17: 30:- Pending translation projects - Mozilla.org, Firefox etc.(Everyone)
-* 17:30 to 18: 30:- Style Guide Review + complete draft ( Drashti Pandya + Everyone)
+* 17:30 to 18: 30:- Style Guide Review + complete draft ( Mehul Patel + Everyone)
 * 18:30 to 19: 00:- Review of today's work and Feedback ( Mehul Patel) 
 
 
@@ -67,11 +67,11 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 * 09:00 to 09: 50:- Yesterday's work review + Follow up ( Mehul Patel) 
 * 09:15 to 10: 15:- Completing yesterdays pending task or a new task ( Task given by the Managers) 
 * 10:15 to 10: 30:- Tea break
-* 10:30 to 11: 30:- Introduce Style guide for the Gujarati language. ( Drashti Pandya + Everyone )
+* 10:30 to 11: 30:- Introduce Style guide for the Gujarati language. ( Mehul Patel + Everyone )
 * 11.:30 to 12:30:- Quality review of Mozilla.org and other associated web pages. (Everyone) + 15 min Team Update
 * 12:30 to 13: 00:- Introduction to Transvision, Fluent, How to use, when to use. (Hands-on) ( Mitesh Pokar) 
 * 13:00 to 14: 00:- Lunch break
-* 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox for Android. ( Drashti Pandya) 
+* 14:00 to 14: 30:- Small game for translating words & Testing Focus for Android and Firefox for Android. ( Mehul Patel) 
 * 14:30 to 15:30:-  Team updates Wiki info, Github info, Pontoon info ( Hariom Panchal) 
 * 15:30 to 15: 45:- Tea Break
 * 15:45 to 16: 00:- Introduction to Mozilla L10n blogs and terminologies ( Hariom Panchal) 
@@ -89,10 +89,19 @@ We are a pleasure to let you know that Mozilla Gujarat conducting an Open sessio
 * RSVP [Here](https://www.facebook.com/events/1601921283243394)
 
 ### Post Event
+* [Meetup Reports] (https://github.com/mozguj/L10n-gu-IN/blob/master/Meetup/Mozilla%20l10n%20Gujarati%20Training%20Meetup%202018.pdf) 
+
 ***
 ### Blog posts
+
+* [Anvee Malviya](https://anveemalviya.wordpress.com/2018/12/11/mozilla-l10n-gujarati-training-meetup/)
+* [Hariom Panchal](https://medium.com/@hariompanchal6079/mozilla-gujarat-l10n-training-meetup-e3d5b6194f7f)
+* [Haard Patel](https://haardpatelblog.wordpress.com/2018/12/17/mozilla-gujarat-l10n-training-meetup/)
+* [Devarsh Ranpara](https://link.medium.com/5WkP3hhrMS)
+* [Mohammad Yahya](https://medium.com/@mohammadyahya010101/mozilla-gujarat-l10n-training-meetup-50a90b6b0863)
 ***
 ### Photos
+* [Drive link](https://bit.ly/2GLnoA0) 
 ***
 ### Social Media
 ***
