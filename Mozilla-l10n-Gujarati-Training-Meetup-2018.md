@@ -84,7 +84,7 @@ Source: https://github.com/mozguj/L10n-gu-IN/issues/20
 ### Open session - Introduction to l10n
 We are a pleasure to let you know that Mozilla Gujarat conducting an Open session on "l10n" which generally called as localization. We'll give a brief idea on what is localization, why localization is important these days and how to get started by contributing to different opensource projects and tool. 
 
-* Speaker: [Mehul Patel](https://about.me/rowdymehul)
+* Speaker: Mitesh Pokar
 * Date & Time: 2nd December 2018 & 11:00 to 13:00
 * RSVP [Here](https://www.facebook.com/events/1601921283243394)
 
