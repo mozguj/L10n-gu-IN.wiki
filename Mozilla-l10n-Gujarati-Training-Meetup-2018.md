@@ -99,6 +99,7 @@ We are a pleasure to let you know that Mozilla Gujarat conducting an Open sessio
 * [Haard Patel](https://haardpatelblog.wordpress.com/2018/12/17/mozilla-gujarat-l10n-training-meetup/)
 * [Devarsh Ranpara](https://link.medium.com/5WkP3hhrMS)
 * [Mohammad Yahya](https://medium.com/@mohammadyahya010101/mozilla-gujarat-l10n-training-meetup-50a90b6b0863)
+* [Mitesh Pokar](https://miteshpokar.wordpress.com/2018/12/20/mozilla-l10n-gujarati-training-meetup-2018/)
 ***
 ### Photos
 * [Drive link](https://bit.ly/2GLnoA0) 
