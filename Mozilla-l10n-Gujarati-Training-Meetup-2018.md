@@ -91,6 +91,10 @@ We are a pleasure to let you know that Mozilla Gujarat conducting an Open sessio
 ### Post Event
 * [Meetup Reports](https://github.com/mozguj/L10n-gu-IN/blob/master/Meetup/Mozilla%20l10n%20Gujarati%20Training%20Meetup%202018.pdf) 
 
+### Video 
+
+* [Mozilla l10n gu IN Meetup 2018 - Quick Teaser](https://youtu.be/gK8c6w0pwGU)
+
 ***
 ### Blog posts
 
