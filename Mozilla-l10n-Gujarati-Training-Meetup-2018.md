@@ -93,7 +93,7 @@ We are a pleasure to let you know that Mozilla Gujarat conducting an Open sessio
 
 ### Video 
 
-* [Quick Teaser](https://youtu.be/gK8c6w0pwGU)
+* [Quick Teaser](https://youtu.be/lIGEGGurLpw)
 
 ***
 ### Blog posts
